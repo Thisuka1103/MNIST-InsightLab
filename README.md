@@ -1,7 +1,4 @@
 # MNIST-InsightLab
-A Multi-Model Benchmarking, Evaluation and Decision Analysis Platform for Handwritten Digit Recognition.
-
-# MNIST-ModelBench
 ### A Multi-Model Benchmarking, Evaluation & Decision Analysis Platform for Handwritten Digit Recognition
 
 A comprehensive machine learning experimentation platform developed using Google Colab to investigate, implement, benchmark, and compare supervised classification and unsupervised clustering algorithms using the MNIST handwritten digit dataset.
