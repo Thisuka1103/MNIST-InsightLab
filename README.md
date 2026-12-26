@@ -324,7 +324,6 @@ The current project is primarily implemented in a single comprehensive Google Co
 4. Select a suitable runtime.
 5. Execute the notebook cells sequentially.
 
-[Open Google Colab](https://colab.research.google.com/)
 
 ### Option 2: Run locally
 
